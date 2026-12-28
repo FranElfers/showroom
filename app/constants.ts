@@ -118,6 +118,8 @@ export const photos: Record<string, Photo[]> = {
         focalLength: "32mm"
       }
     },
+  ],
+  bariloche: [
     {
       url: DOMAIN + "cumbre-este-cerro-catedral.webp",
       urlLowQuality: DOMAIN + "cumbre-este-cerro-catedral-sm.webp",
