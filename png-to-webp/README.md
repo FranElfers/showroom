@@ -1,6 +1,6 @@
-# PNG to WebP Converter
+# PNG/JPG to WebP Converter
 
-Converts PNG images in `input/` to WebP in `output/` using [Bun.image](https://bun.com/docs/runtime/image) — no npm dependencies or native binaries required.
+Converts PNG and JPG images in `input/` to WebP in `output/` using [Bun.image](https://bun.com/docs/runtime/image) — no npm dependencies or native binaries required.
 
 ## Prerequisites
 
@@ -8,14 +8,14 @@ Converts PNG images in `input/` to WebP in `output/` using [Bun.image](https://b
 
 ## Usage
 
-1. Place `.png` files in the `input` folder.
+1. Place `.png`, `.jpg` or `.jpeg` files in the `input` folder.
 2. Run from the project directory:
 
 ```bash
 bun index.js [quality] [--concurrency N]
 ```
 
-Quality is optional (0–100, default `90`).
+Quality is optional (0–100, default `75`). The `-sm` version always uses `30`.
 Concurrency is optional (1–10, default `1`).
 
 ### Example
@@ -38,6 +38,6 @@ bun run start
 
 **What it does:**
 
-1. Scans `input/` for `.png` files.
-2. Converts each image to WebP with the given quality.
-3. Writes `output/<name>.webp`.
+1. Scans `input/` for `.png`, `.jpg` and `.jpeg` files.
+2. Converts each image to WebP twice, both at full size: the given quality and the `-sm` version.
+3. Writes `output/<name>.webp` and `output/<name>-sm.webp`.

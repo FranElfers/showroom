@@ -33,6 +33,11 @@ The project is built with Next.js App Router, using React Server Components by d
 
 ## How to Extend the Project
 1. **Adding Photos**: Append objects to the respective category arrays in `export const photos` within `app/constants.ts`. Do not include a `category` attribute inside the photo objects. Each photo must include `url` and **`urlLowQuality`** (a smaller asset for the grid). Include a `camera` object with `iso`, `aperture`, `shutterSpeed`, and `focalLength` to show EXIF in hover overlays and in the lightbox. To tune grid thumbnail resolution globally, edit **`GRID_IMAGE_SIZES`** (and optionally `quality` in `PhotoCard.tsx`).
+   - **Order**: convert with `png-to-webp` → upload both files to the R2 bucket root → edit `constants.ts` → `pnpm blur` (downloads from R2, so it fails if they aren't uploaded) → push.
+   - **Quality**: full `url` is WebP 75, `-sm` is WebP 30, both at full size (the tool's defaults).
+   - **Names**: use a descriptive file name and settle it before uploading; it becomes the `?photo=` value, so renaming breaks shared links.
+   - **Camera data**: take it from the exported JPG's EXIF.
+   - **Deploy**: pushing to `master` updates the live site automatically.
 2. **Adding Categories**: Simply add a new array to the `photos` object in `constants.ts`. The `Navbar` automatically reads `Object.keys(photos)` to generate navigation tabs.
 3. **Adding Views**: If adding a new view mode, update the union type and `parseView` / `buildQuery` in `page.tsx` and add a new button in `ViewModeSwitch`.
 
