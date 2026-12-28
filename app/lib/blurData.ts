@@ -40,6 +40,14 @@ export const BLUR_DATA: Record<string, { src: string; ratio: number }> = {
     "src": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAwBACdASoYABAAPu1kqk4ppaQiMAgBMB2JQBOl67GZgMsd5JnVeCDjNIAA/kCAm+r7glyOuAc4PaWUtrSYPyKwBx0Q9fR+xNpFOOb9wOoZeB4XbwmwwkmWlQceVB05iNwqLqQamvwLEkJfGQ3lp0TLqH/bnNVpnR1+9AAA",
     "ratio": 1.5
   },
+  "sendero-frey.webp": {
+    "src": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAACQBgCdASoYACQAPu1oqU8ppiOiKrgN+TAdiWMAwvgKtYPIbPdn6RSFKfD9CzGfh8DjvUcAjbdjqrSGZPAAAP7cb+WIqkDxpOFrzgv0OW+xUZrx1SpX4scOzS2zzPkxGGrw4WV0u9SkTr/TkZccwPWuokMLNZ3OaoiumtNRbZg9sa9sFXCBFYRxdVD05iD3IMcBukMFql0O1ox0wJrGqUC5wf+0q50r04lU9hIjVsDGoXvX0t+lzKTjimlDhiEeWXpf44kSIBhp3/zPfo/UnWY/Z7g4AA==",
+    "ratio": 0.6667
+  },
+  "laguna-toncek.webp": {
+    "src": "data:image/webp;base64,UklGRgIBAABXRUJQVlA4IPYAAACQBgCdASoYACsAPu1kq1CppSOiqrgMATAdiWMApIBF1A6HQGHFBT5Ik93z3je128ofkXpxvHFoTR1hVPeAAP738FNApd1EIoLZl+NaonjgZKVL8OiAn+AoAjRR0T62DOcY2e34/38hqasEWI79HDd3geY/ryhQ7cGEBfC/sKIK9I2RTlIzEtBuDm7k88YdEff5fmCR1kn91lebXqcOR/skjluXC4uvUEVvF6ZUxNNggYkJ2qLd1Xo8E5fLczFF7KytizHMsFMHq2zghn3Qcr17WWJFuyLanm/dGIUzRSyMBhC8RDRV81mtRnVRPOCfrHovT/cAAAA=",
+    "ratio": 0.5624
+  },
   "PIC02406-Pano.webp": {
     "src": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAABQAwCdASoYAAkAPu1iqU2ppaOiMAgBMB2JQBOgBgw1Dxy8jAD+7uKj/s3mi8Mg7z67/oMrPtGmOLuhEzEf9Wc/zZbjXyzt44MMPmS3wTcxfWuhRC9d7z/0nSo7k08AAAA=",
     "ratio": 2.5672

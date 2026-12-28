@@ -143,6 +143,28 @@ export const photos: Record<string, Photo[]> = {
         focalLength: "70mm"
       }
     },
+    {
+      url: DOMAIN + "sendero-frey.webp",
+      urlLowQuality: DOMAIN + "sendero-frey-sm.webp",
+      orientation: "vertical" as Orientation,
+      camera: {
+        iso: 400,
+        aperture: "f/13",
+        shutterSpeed: "1/160s",
+        focalLength: "70mm"
+      }
+    },
+    {
+      url: DOMAIN + "laguna-toncek.webp",
+      urlLowQuality: DOMAIN + "laguna-toncek-sm.webp",
+      orientation: "vertical" as Orientation,
+      camera: {
+        iso: 125,
+        aperture: "f/10",
+        shutterSpeed: "1/500s",
+        focalLength: "28mm"
+      }
+    },
   ],
   bsas: [
     {
