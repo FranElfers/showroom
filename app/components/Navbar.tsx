@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { Category, photos } from "../constants";
 import { ViewModeSwitch } from "./ViewModeSwitch";
 
@@ -35,6 +35,19 @@ export function Navbar({
     return () => window.removeEventListener("scroll", handleScroll);
   }, [lastScrollY]);
 
+  const tabsRef = useRef<HTMLDivElement>(null);
+
+  // Keep the active tab visible when the strip overflows (e.g. opening a shared link on a phone).
+  useEffect(() => {
+    const tabs = tabsRef.current;
+    const active = tabs?.querySelector<HTMLElement>("[aria-current]");
+    if (!tabs || !active) return;
+    tabs.scrollTo({
+      left: active.offsetLeft - (tabs.clientWidth - active.offsetWidth) / 2,
+      behavior: "smooth",
+    });
+  }, [currentCategory]);
+
   const categories = ["todos", ...Object.keys(photos)] as Category[];
 
   return (
@@ -43,12 +56,16 @@ export function Navbar({
         }`}
     >
       <div className="mx-auto flex h-20 max-w-[2560px] items-center justify-between px-6 md:px-12">
-        <div className="flex items-center gap-8">
+        <div
+          ref={tabsRef}
+          className="relative -ml-6 flex min-w-0 items-center gap-8 overflow-x-auto py-2 pl-6 pr-8 [scrollbar-width:none] max-md:mask-r-from-[calc(100%-2rem)]"
+        >
           {categories.map((cat) => (
             <button
               key={cat}
+              aria-current={currentCategory === cat ? "true" : undefined}
               onClick={() => onCategoryChange(cat)}
-              className={`text-xs uppercase tracking-[0.2em] transition-all duration-500 ${currentCategory === cat
+              className={`shrink-0 text-xs uppercase tracking-[0.2em] transition-all duration-500 ${currentCategory === cat
                 ? "text-white font-medium"
                 : "text-white/50 hover:text-white/80"
                 }`}
