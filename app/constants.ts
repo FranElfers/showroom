@@ -8,6 +8,7 @@ export interface Photo {
   /** Smaller asset for grid thumbnails. */
   urlLowQuality: string
   orientation: Orientation
+  title: string
   camera: {
     iso: number
     aperture: string
@@ -37,6 +38,7 @@ export const photos: Record<string, Photo[]> = {
       url: DOMAIN + "PIC03277.webp",
       urlLowQuality: DOMAIN + "PIC03277-sm.webp",
       orientation: "horizontal" as Orientation,
+      title: "Lago Lácar desde Cerro Colorado",
       camera: {
         iso: 500,
         aperture: "f/9",
@@ -48,6 +50,7 @@ export const photos: Record<string, Photo[]> = {
       url: DOMAIN + "PIC04257.webp",
       urlLowQuality: DOMAIN + "PIC04257-sm.webp",
       orientation: "horizontal" as Orientation,
+      title: "Lago Lolog",
       camera: {
         iso: 1000,
         aperture: "f/9",
@@ -59,6 +62,7 @@ export const photos: Record<string, Photo[]> = {
       url: DOMAIN + "PIC03152.webp",
       urlLowQuality: DOMAIN + "PIC03152-sm.webp",
       orientation: "horizontal" as Orientation,
+      title: "Pozones De Caleufú",
       camera: {
         iso: 500,
         aperture: "f/9",
@@ -70,6 +74,7 @@ export const photos: Record<string, Photo[]> = {
       url: DOMAIN + "PIC03215.webp",
       urlLowQuality: DOMAIN + "PIC03215-sm.webp",
       orientation: "vertical" as Orientation,
+      title: "Lago Lácar desde ruta 40",
       camera: {
         iso: 125,
         aperture: "f/5.6",
@@ -81,6 +86,7 @@ export const photos: Record<string, Photo[]> = {
       url: DOMAIN + "PIC03308.webp",
       urlLowQuality: DOMAIN + "PIC03308-sm.webp",
       orientation: "vertical" as Orientation,
+      title: "Ruta 40",
       camera: {
         iso: 160,
         aperture: "f/10",
@@ -92,6 +98,7 @@ export const photos: Record<string, Photo[]> = {
       url: DOMAIN + "PIC03122.webp",
       urlLowQuality: DOMAIN + "PIC03122-sm.webp",
       orientation: "horizontal" as Orientation,
+      title: "Ruta del desierto",
       camera: {
         iso: 2000,
         aperture: "f/5.6",
@@ -103,6 +110,7 @@ export const photos: Record<string, Photo[]> = {
       url: DOMAIN + "PIC02099.webp",
       urlLowQuality: DOMAIN + "PIC02099-sm.webp",
       orientation: "horizontal" as Orientation,
+      title: "Cerro Curruhuinca",
       camera: {
         iso: 100,
         aperture: "f/5",
@@ -114,6 +122,7 @@ export const photos: Record<string, Photo[]> = {
       url: DOMAIN + "cumbre-este-cerro-catedral.webp",
       urlLowQuality: DOMAIN + "cumbre-este-cerro-catedral-sm.webp",
       orientation: "horizontal" as Orientation,
+      title: "Cumbre Este del Cerro Catedral",
       camera: {
         iso: 125,
         aperture: "f/3.5",
@@ -125,6 +134,7 @@ export const photos: Record<string, Photo[]> = {
       url: DOMAIN + "pico-d-agostini.webp",
       urlLowQuality: DOMAIN + "pico-d-agostini-sm.webp",
       orientation: "horizontal" as Orientation,
+      title: "Pico D'Agostini",
       camera: {
         iso: 4000,
         aperture: "f/11",
@@ -136,6 +146,7 @@ export const photos: Record<string, Photo[]> = {
       url: DOMAIN + "frey-desde-laguna.webp",
       urlLowQuality: DOMAIN + "frey-desde-laguna-sm.webp",
       orientation: "horizontal" as Orientation,
+      title: "Refugio Frey desde Laguna Toncek",
       camera: {
         iso: 125,
         aperture: "f/9",
@@ -147,6 +158,7 @@ export const photos: Record<string, Photo[]> = {
       url: DOMAIN + "sendero-frey.webp",
       urlLowQuality: DOMAIN + "sendero-frey-sm.webp",
       orientation: "vertical" as Orientation,
+      title: "Sendero Frey",
       camera: {
         iso: 400,
         aperture: "f/13",
@@ -158,6 +170,7 @@ export const photos: Record<string, Photo[]> = {
       url: DOMAIN + "laguna-toncek.webp",
       urlLowQuality: DOMAIN + "laguna-toncek-sm.webp",
       orientation: "vertical" as Orientation,
+      title: "Laguna Toncek",
       camera: {
         iso: 125,
         aperture: "f/10",
@@ -171,6 +184,7 @@ export const photos: Record<string, Photo[]> = {
       url: DOMAIN + "PIC02406-Pano.webp",
       urlLowQuality: DOMAIN + "PIC02406-Pano-sm.webp",
       orientation: "horizontal" as Orientation,
+      title: "",
       camera: {
         iso: 400,
         aperture: "f/5.6",
@@ -182,6 +196,7 @@ export const photos: Record<string, Photo[]> = {
       url: DOMAIN + "PIC02307-Pano.webp",
       urlLowQuality: DOMAIN + "PIC02307-Pano-sm.webp",
       orientation: "horizontal" as Orientation,
+      title: "",
       camera: {
         iso: 100,
         aperture: "f/8",
