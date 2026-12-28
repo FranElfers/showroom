@@ -110,6 +110,39 @@ export const photos: Record<string, Photo[]> = {
         focalLength: "32mm"
       }
     },
+    {
+      url: DOMAIN + "cumbre-este-cerro-catedral.webp",
+      urlLowQuality: DOMAIN + "cumbre-este-cerro-catedral-sm.webp",
+      orientation: "horizontal" as Orientation,
+      camera: {
+        iso: 125,
+        aperture: "f/3.5",
+        shutterSpeed: "1/500s",
+        focalLength: "28mm"
+      }
+    },
+    {
+      url: DOMAIN + "pico-d-agostini.webp",
+      urlLowQuality: DOMAIN + "pico-d-agostini-sm.webp",
+      orientation: "horizontal" as Orientation,
+      camera: {
+        iso: 4000,
+        aperture: "f/11",
+        shutterSpeed: "1/2500s",
+        focalLength: "40mm"
+      }
+    },
+    {
+      url: DOMAIN + "frey-desde-laguna.webp",
+      urlLowQuality: DOMAIN + "frey-desde-laguna-sm.webp",
+      orientation: "horizontal" as Orientation,
+      camera: {
+        iso: 125,
+        aperture: "f/9",
+        shutterSpeed: "1/320s",
+        focalLength: "70mm"
+      }
+    },
   ],
   bsas: [
     {
